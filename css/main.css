@@ -376,3 +376,16 @@ header #links {
 header #links > a:first-of-type {
     margin-left: auto;
 }
+/* Golden Acres checkout */
+.content-form .cart-total {
+    color: var(--forest-green);
+    font-weight: bold;
+    margin: 24px 0;
+}
+
+.content-form > .btn-success {
+    align-self: flex-end;
+    min-width: 180px;
+    padding: 12px 24px;
+    border-radius: 8px;
+}
