@@ -365,3 +365,14 @@ main > .filter-box {
     background-color: #1e3928;
     border-color: #1e3928;
 }
+
+/* Align navigation links to the right */
+header #links {
+    flex: 1;
+    gap: 24px;
+    padding-right: 12px;
+}
+
+header #links > a:first-of-type {
+    margin-left: auto;
+}
