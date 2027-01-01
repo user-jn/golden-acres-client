@@ -36,6 +36,12 @@ function loadHome()
     categoryService.getAllCategories(loadCategories);
 }
 
+// Display the Golden Acres story page
+function showAbout()
+{
+    templateBuilder.build('about', {}, 'main');
+}
+
 function editProfile()
 {
     profileService.loadProfile();

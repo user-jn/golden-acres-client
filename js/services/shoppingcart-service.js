@@ -102,6 +102,29 @@ class ShoppingCartService {
         this.cart.items.forEach(item => {
             this.buildItem(item, contentDiv)
         });
+
+        // Display the shopping cart total
+        const total = document.createElement("h3");
+        total.classList.add("cart-total");
+        total.innerText = `Total: $${Number(this.cart.total).toFixed(2)}`;
+
+        contentDiv.appendChild(total);
+
+        // Create the checkout button
+        const checkoutButton = document.createElement("button");
+
+        checkoutButton.classList.add("btn", "btn-success");
+        checkoutButton.innerText = "Place Order";
+
+        // Disable checkout when the cart is empty
+        checkoutButton.disabled = this.cart.items.length === 0;
+
+        // Connect the button to our checkout method
+        checkoutButton.addEventListener("click", () => {
+            this.checkout(checkoutButton);
+        });
+
+        contentDiv.appendChild(checkoutButton);
     }
 
     buildItem(item, parent)
@@ -139,6 +162,53 @@ class ShoppingCartService {
 
 
         parent.appendChild(outerDiv);
+    }
+    // Submit the customer's shopping cart as an order
+    async checkout(button)
+    {
+        // Prevent repeated submissions
+        if (button.disabled)
+        {
+            return;
+        }
+
+        button.disabled = true;
+
+        try
+        {
+            // Send a checkout request to our Spring Boot API
+            const url = `${config.baseUrl}/orders`;
+
+            const response = await axios.post(url, {});
+
+            // Retrieve the newly created order
+            const order = response.data;
+
+            // The backend has successfully cleared the cart
+            this.setCart({
+                items: {},
+                total: 0
+            });
+
+            // Refresh the shopping cart display
+            this.updateCartDisplay();
+            this.loadCartPage();
+
+            // Display the order confirmation
+            templateBuilder.append("message", {
+                message: `Order #${order.orderId} placed successfully!`
+            }, "errors");
+        }
+        catch (error)
+        {
+            // Allow the customer to try again
+            button.disabled = false;
+
+            // Display an error without clearing the cart
+            templateBuilder.append("error", {
+                error: "Checkout failed. Please verify your profile and cart."
+            }, "errors");
+        }
     }
 
     clearCart()

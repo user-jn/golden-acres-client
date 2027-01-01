@@ -201,3 +201,519 @@ main > .content-form .cart-item
     margin-bottom: 2px !important;
 }
 
+/* ======================================
+   GOLDEN ACRES - BRAND COLORS
+   ====================================== */
+
+:root {
+    --forest-green: #294c36;
+    --harvest-gold: #d5ad50;
+    --cream: #f6f0e3;
+    --earth-brown: #79553d;
+    --white: #ffffff;
+    --text-dark: #26372c;
+}
+
+/* Global website styling */
+body {
+    background-color: var(--cream);
+    color: var(--text-dark);
+    font-family: Arial, sans-serif;
+}
+
+h1, h2, h3, h4 {
+    font-family: Georgia, serif;
+}
+
+/* ======================================
+   GOLDEN ACRES - NAVIGATION
+   ====================================== */
+
+header {
+    background: var(--forest-green);
+    border-bottom: 3px solid var(--harvest-gold);
+    box-shadow: none;
+    color: var(--cream);
+    height: auto;
+    min-height: 100px;
+    padding: 12px 24px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+header #links {
+    align-items: center;
+}
+
+header div {
+    align-items: center;
+}
+
+header .brand-logo {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+}
+
+header a {
+    color: var(--cream);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+header a:hover {
+    color: var(--harvest-gold);
+}
+
+header .cart {
+    color: var(--harvest-gold);
+}
+
+/* ======================================
+   GOLDEN ACRES - PRODUCT FILTERS
+   ====================================== */
+
+main > .filter-box {
+    background-color: var(--white);
+    border: 1px solid #ded8cb;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.filter-box h3 {
+    color: var(--forest-green);
+    margin-bottom: 20px;
+}
+
+.form-select {
+    border-radius: 8px;
+    border-color: #d8d3c7;
+}
+
+.form-range {
+    accent-color: var(--forest-green);
+}
+
+.form-range::-webkit-slider-thumb {
+    background-color: var(--forest-green);
+}
+
+.form-range::-moz-range-thumb {
+    background-color: var(--forest-green);
+}
+
+/* ======================================
+   GOLDEN ACRES - PRODUCT CARDS
+   ====================================== */
+
+.product {
+    background-color: var(--white);
+    border: 1px solid #ded8cb;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+}
+
+.product h4 {
+    color: var(--forest-green);
+}
+
+.product .photo > img {
+    width: 48%;
+    max-height: 160px;
+    object-fit: contain;
+    border: none;
+    border-radius: 8px;
+}
+
+.product .price {
+    color: var(--forest-green);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.product p {
+    color: #59635c;
+    line-height: 1.5;
+}
+
+.product .add-button button {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* ======================================
+   GOLDEN ACRES - BUTTONS
+   ====================================== */
+
+.btn-success {
+    background-color: var(--forest-green);
+    border-color: var(--forest-green);
+}
+
+.btn-success:hover {
+    background-color: #1e3928;
+    border-color: #1e3928;
+}
+
+.btn-primary {
+    background-color: var(--forest-green);
+    border-color: var(--forest-green);
+}
+
+.btn-primary:hover {
+    background-color: #1e3928;
+    border-color: #1e3928;
+}
+
+/* Align navigation links to the right */
+header #links {
+    flex: 1;
+    gap: 24px;
+    padding-right: 12px;
+}
+
+header #links > a:first-of-type {
+    margin-left: auto;
+}
+/* Golden Acres checkout */
+.content-form .cart-total {
+    color: var(--forest-green);
+    font-weight: bold;
+    margin: 24px 0;
+}
+
+.content-form > .btn-success {
+    align-self: flex-end;
+    min-width: 180px;
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+
+/* ======================================
+   GOLDEN ACRES - FINAL LAYOUT
+   ====================================== */
+
+main {
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 20px;
+    padding: 20px;
+    margin: 0;
+    height: auto;
+}
+
+main > .filter-box {
+    width: auto;
+    align-self: start;
+}
+
+main > .content {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    height: auto;
+    min-width: 0;
+    overflow: visible;
+}
+
+.product {
+    margin: 0;
+    min-width: 0;
+}
+
+#errors {
+    width: 100%;
+    z-index: 1100;
+}
+
+/* Consistent product photography */
+
+.product .photo > img {
+    width: 48%;
+    height: 150px;
+    object-fit: contain;
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+
+/* Shopping cart and profile layouts */
+
+main:has(> .content-form) {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+main:has(> .content-form) > .filter-box {
+    display: none;
+}
+
+main > .content-form {
+    background-color: var(--white);
+    border: 1px solid #ded8cb;
+    border-radius: 12px;
+    padding: 24px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.content-form h1 {
+    color: var(--forest-green);
+    margin-bottom: 24px;
+}
+
+.content-form .cart-item {
+    padding: 16px 0;
+}
+
+/* Responsive layouts */
+
+@media (max-width: 1100px) {
+    main > .content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    main {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 12px;
+    }
+
+    main > .content {
+        grid-template-columns: 1fr;
+    }
+
+    header #links {
+        flex-wrap: wrap;
+    }
+}
+
+/* Compact market header */
+header {
+    min-height: 80px;
+    padding: 8px 24px;
+}
+
+header .brand-logo {
+    width: 245px;
+}
+
+/* Cleaner product cards */
+.product {
+    border-radius: 6px;
+    box-shadow: none;
+    padding: 14px;
+}
+
+.product .photo {
+    display: block;
+    padding: 0;
+    margin-bottom: 16px;
+}
+
+.product .photo > img {
+    width: 100%;
+    height: 180px;
+    max-height: none;
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+/* Product name and price */
+.product-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.product-heading h4 {
+    font-size: 1.15rem;
+    margin: 0;
+}
+
+.product-heading .price {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+/* Product descriptions */
+.product p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* Simple buttons */
+.product .add-button button {
+    border-radius: 4px;
+    font-size: 0.85rem;
+    text-transform: none;
+}
+
+/* Filter panel */
+main > .filter-box {
+    border-radius: 6px;
+}
+
+/* Store footer */
+footer {
+    background-color: var(--forest-green);
+    color: var(--cream);
+    text-align: center;
+    padding: 24px;
+    border-top: 3px solid var(--harvest-gold);
+}
+
+footer p {
+    font-family: Georgia, serif;
+    margin-bottom: 6px;
+}
+
+footer small {
+    display: block;
+    margin-top: 4px;
+}
+
+/* ======================================
+   GOLDEN ACRES - OUR STORY
+   ====================================== */
+
+main > .about-page {
+    max-width: 1100px;
+    width: 100%;
+    padding: 0;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+/* Story introduction */
+
+.about-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    background-color: var(--cream);
+}
+
+.about-intro-text {
+    padding: 40px;
+}
+
+.about-label {
+    color: var(--earth-brown);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.about-intro h1 {
+    color: var(--forest-green);
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 16px 0 24px;
+}
+
+.about-intro p {
+    line-height: 1.8;
+    color: #59635c;
+}
+
+.about-intro-text button {
+    margin-top: 12px;
+}
+
+/* Story photograph */
+
+.about-hero-image {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    object-fit: cover;
+}
+
+/* Market categories */
+
+.about-market {
+    padding: 36px;
+}
+
+.about-market h2 {
+    text-align: center;
+    color: var(--forest-green);
+    margin-bottom: 30px;
+}
+
+.about-categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.about-category {
+    text-align: center;
+}
+
+.about-category img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.about-category h3 {
+    font-size: 20px;
+    color: var(--forest-green);
+    margin-top: 16px;
+}
+
+.about-category p {
+    color: #59635c;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Closing brand section */
+
+.about-closing {
+    background-color: var(--forest-green);
+    color: var(--cream);
+    text-align: center;
+    padding: 32px;
+}
+
+.about-closing h2 {
+    color: var(--harvest-gold);
+}
+
+.about-closing p {
+    font-family: Georgia, serif;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+/* Responsive layout */
+
+@media (max-width: 700px) {
+
+    .about-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .about-intro-text {
+        padding: 24px;
+    }
+
+    .about-intro h1 {
+        font-size: 30px;
+    }
+
+    .about-hero-image {
+        min-height: 0;
+        height: 240px;
+    }
+
+    .about-categories {
+        grid-template-columns: 1fr;
+    }
+}
