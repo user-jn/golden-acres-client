@@ -574,3 +574,146 @@ footer small {
     display: block;
     margin-top: 4px;
 }
+
+/* ======================================
+   GOLDEN ACRES - OUR STORY
+   ====================================== */
+
+main > .about-page {
+    max-width: 1100px;
+    width: 100%;
+    padding: 0;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+/* Story introduction */
+
+.about-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    background-color: var(--cream);
+}
+
+.about-intro-text {
+    padding: 40px;
+}
+
+.about-label {
+    color: var(--earth-brown);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.about-intro h1 {
+    color: var(--forest-green);
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 16px 0 24px;
+}
+
+.about-intro p {
+    line-height: 1.8;
+    color: #59635c;
+}
+
+.about-intro-text button {
+    margin-top: 12px;
+}
+
+/* Story photograph */
+
+.about-hero-image {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    object-fit: cover;
+}
+
+/* Market categories */
+
+.about-market {
+    padding: 36px;
+}
+
+.about-market h2 {
+    text-align: center;
+    color: var(--forest-green);
+    margin-bottom: 30px;
+}
+
+.about-categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.about-category {
+    text-align: center;
+}
+
+.about-category img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.about-category h3 {
+    font-size: 20px;
+    color: var(--forest-green);
+    margin-top: 16px;
+}
+
+.about-category p {
+    color: #59635c;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Closing brand section */
+
+.about-closing {
+    background-color: var(--forest-green);
+    color: var(--cream);
+    text-align: center;
+    padding: 32px;
+}
+
+.about-closing h2 {
+    color: var(--harvest-gold);
+}
+
+.about-closing p {
+    font-family: Georgia, serif;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+/* Responsive layout */
+
+@media (max-width: 700px) {
+
+    .about-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .about-intro-text {
+        padding: 24px;
+    }
+
+    .about-intro h1 {
+        font-size: 30px;
+    }
+
+    .about-hero-image {
+        min-height: 0;
+        height: 240px;
+    }
+
+    .about-categories {
+        grid-template-columns: 1fr;
+    }
+}
