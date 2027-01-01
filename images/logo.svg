@@ -1,25 +1,49 @@
-<svg viewBox="0 0 480 200" xmlns="http://www.w3.org/2000/svg">
-  <!-- Define styles -->
-  <style>
-    .easy-text {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 110px;
-      font-weight: 700;
-      fill: #00875a;
-      letter-spacing: -8px;
-    }
-    .shop-text {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 48px;
-      font-weight: 300;
-      fill: #1a1a1a;
-      letter-spacing: 24px;
-    }
-  </style>
-  
-  <!-- "grocery" text -->
-  <text x="10" y="110" class="easy-text">grocery</text>
-  
-  <!-- "app" text -->
-  <text x="28" y="160" class="shop-text">store</text>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="440"
+     height="130"
+     viewBox="0 0 440 130">
+
+  <!-- Golden wheat symbol -->
+  <g stroke="#D5AD50"
+     stroke-width="3"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     fill="none">
+
+    <path d="M45 102 C45 75 45 48 45 20"/>
+
+    <path d="M45 42 Q20 38 22 20 Q42 23 45 42"/>
+    <path d="M45 55 Q70 50 68 32 Q48 36 45 55"/>
+    <path d="M45 69 Q20 65 22 47 Q42 50 45 69"/>
+    <path d="M45 82 Q70 77 68 59 Q48 63 45 82"/>
+
+  </g>
+
+  <!-- Store name -->
+  <text x="90" y="49"
+        font-family="Georgia, serif"
+        font-size="34"
+        font-weight="bold"
+        fill="#F6F0E3">
+    GOLDEN ACRES
+  </text>
+
+  <!-- Store type -->
+  <text x="93" y="75"
+        font-family="Arial, sans-serif"
+        font-size="13"
+        letter-spacing="5"
+        fill="#D5AD50">
+    FARMERS MARKET
+  </text>
+
+  <!-- Tagline -->
+  <text x="93" y="100"
+        font-family="Georgia, serif"
+        font-size="16"
+        font-style="italic"
+        fill="#F6F0E3">
+    Fresh from the farm.
+  </text>
+
 </svg>
